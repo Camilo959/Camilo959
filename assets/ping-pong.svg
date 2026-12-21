@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="130" viewBox="0 0 600 130" role="img" aria-labelledby="t">
+  <title id="t">Two paddles playing table tennis</title>
+  <!-- Generado: peloteo de 8 golpes distintos (8.4 s) que se repite. Fondo transparente para modo claro y oscuro. -->
+
+  <rect x="60" y="100" width="480" height="6" rx="1.5" fill="#2F81F7"/>
+  <line x1="300" y1="100" x2="300" y2="106" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+  <g stroke="#8b949e" stroke-width="3" stroke-linecap="round">
+    <line x1="90" y1="106" x2="90" y2="126"/>
+    <line x1="510" y1="106" x2="510" y2="126"/>
+  </g>
+  <line x1="300" y1="84" x2="300" y2="100" stroke="#8b949e" stroke-width="2"/>
+  <rect x="297" y="82" width="6" height="2.5" rx="1" fill="#8b949e"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="8.40s" repeatCount="indefinite"
+      values="46 82;46 86;46 80;46 82;46 82" keyTimes="0.0000;0.2262;0.5238;0.7381;1.0000"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" dur="8.40s" repeatCount="indefinite"
+        values="-28;0;0;-28;0;0;-28;0;0;-28;0;0;-28" keyTimes="0.0000;0.0179;0.2083;0.2262;0.2440;0.5060;0.5238;0.5417;0.7202;0.7381;0.7560;0.9821;1.0000"/>
+      <rect x="-3" y="4" width="6" height="22" rx="2.5" fill="#8b949e"/>
+      <ellipse cx="0" cy="-8" rx="11" ry="14" fill="#F85149"/>
+    </g>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="8.40s" repeatCount="indefinite"
+      values="554 80;554 82;554 76;554 88;554 80;554 80" keyTimes="0.0000;0.1310;0.3988;0.6071;0.8810;1.0000"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" dur="8.40s" repeatCount="indefinite"
+        values="0;0;28;0;0;28;0;0;28;0;0;28;0;0" keyTimes="0.0000;0.1131;0.1310;0.1488;0.3810;0.3988;0.4167;0.5893;0.6071;0.6250;0.8631;0.8810;0.8988;1.0000"/>
+      <rect x="-3" y="4" width="6" height="22" rx="2.5" fill="#8b949e"/>
+      <ellipse cx="0" cy="-8" rx="11" ry="14" fill="#2F81F7" stroke="#8b949e" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <circle r="4.5" fill="#f0f6fc" stroke="#8b949e" stroke-width="1.2">
+    <animateMotion dur="8.40s" repeatCount="indefinite" calcMode="linear"
+      keyPoints="0;0.0949;0.1245;0.2233;0.2475;0.3237;0.3757;0.4517;0.5019;0.6093;0.6253;0.7116;0.7499;0.8345;0.8753;0.9831;1" keyTimes="0;0.0998;0.1310;0.2074;0.2262;0.3288;0.3988;0.4741;0.5238;0.5963;0.6071;0.6979;0.7381;0.8345;0.8810;0.9839;1"
+      path="M 60 76 Q 245.0 18.0 430.0 95.5 Q 485.0 52.0 540.0 76.0 Q 345.0 40.0 150.0 95.5 Q 105.0 60.0 60.0 80.0 Q 200.0 -15.0 340.0 95.5 Q 440.0 40.0 540.0 70.0 Q 397.5 -5.0 255.0 95.5 Q 157.5 50.0 60.0 74.0 Q 272.5 44.0 485.0 95.5 Q 512.5 62.0 540.0 82.0 Q 372.5 20.0 205.0 95.5 Q 132.5 48.0 60.0 76.0 Q 222.5 8.0 385.0 95.5 Q 462.5 46.0 540.0 74.0 Q 327.5 30.0 115.0 95.5 Q 87.5 55.0 60.0 76.0"/>
+  </circle>
+</svg>
