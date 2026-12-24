@@ -40,7 +40,6 @@ const camilo = {
 | Project | What it is | Built with |
 |---|---|---|
 | [**Appointment scheduling API**](https://github.com/Camilo959/manicure-appointments) | REST API to manage appointments, clients and services, with roles and availability rules | TypeScript · Express · Prisma · PostgreSQL · Jest |
-| [**Task manager**](https://github.com/Camilo959/task-manager) | Web app with login and role-based access | React · Node.js · Express · PostgreSQL · Tailwind |
 | [**Notification service**](https://github.com/FleetOpsProyect/grupo_04_notificaciones) | Team project: email alerts for a vehicle fleet, event-driven and deployed on AWS | Node.js · Docker · AWS · GitHub Actions |
 | [**AI Chess**](https://github.com/Camilo959/ai-chess) | Backend where AI models play chess against each other — every move is validated by the server | TypeScript · Fastify · PostgreSQL · Vitest |
 
